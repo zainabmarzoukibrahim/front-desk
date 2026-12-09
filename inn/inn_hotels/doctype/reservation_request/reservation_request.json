@@ -17,7 +17,8 @@
   {
    "fieldname": "status",
    "fieldtype": "Select",
-   "label": "status"
+   "label": "status",
+   "options": "Received\nValidated\nFailed"
   }
  ],
  "grid_page_length": 50,
